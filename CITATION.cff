@@ -10,7 +10,6 @@ authors:
   - family-names: Zhao
     given-names: Jie
     affiliation: "School of Computer and Information, Hefei University of Technology"
-    email: jzhaoch@hfut.edu.cn
   - family-names: Fan
     given-names: Jiahe
     affiliation: "National Key Laboratory of Deep Space Exploration/School of Information Science and Technology, University of Science and Technology of China"
@@ -29,7 +28,6 @@ authors:
   - family-names: Zhang
     given-names: Tianzhu
     affiliation: "National Key Laboratory of Deep Space Exploration/School of Information Science and Technology, University of Science and Technology of China"
-    email: tzzhang@ustc.edu.cn
 repository-code: "https://github.com/cs-fisha/openVVNs"
 license: MIT
 preferred-citation:

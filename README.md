@@ -16,7 +16,7 @@
 <p>
   <sup>1</sup>National Key Laboratory of Deep Space Exploration / School of Information Science and Technology, University of Science and Technology of China<br>
   <sup>2</sup>School of Computer and Information, Hefei University of Technology<br>
-  <sub><sup>*</sup>Corresponding authors: <code>jzhaoch@hfut.edu.cn</code>, <code>tzzhang@ustc.edu.cn</code> &nbsp;|&nbsp; First author: <code>cs_fisha@mail.ustc.edu.cn</code></sub>
+  <sub><sup>*</sup>Corresponding authors &nbsp;|&nbsp; Contact: <code>cs_fisha@mail.ustc.edu.cn</code></sub>
 </p>
 
 <p>
