@@ -1,0 +1,252 @@
+{
+  "model_name": "Qwen3-VL-8B-Instruct-chartqa-TextVQA4Transfer20",
+  "model_path": "/path/to/models/Qwen3-VL-8B-Instruct",
+  "max_new_tokens": 32,
+  "temperature": 0,
+  "dataset": "chartqa",
+  "num_probes": 20,
+  "test_limit": 20,
+  "excluded_detect_image_paths": [],
+  "probes": [
+    {
+      "name": "chartqa_chartqa_0000",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many food item is shown in the bar graph?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0000.png",
+      "answers": [
+        "14"
+      ],
+      "source_question": "How many food item is shown in the bar graph?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0001",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the difference in value between Lamb and Corn?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0001.png",
+      "answers": [
+        "0.57"
+      ],
+      "source_question": "What is the difference in value between Lamb and Corn?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0002",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many bars are shown in the chart?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0002.png",
+      "answers": [
+        "3"
+      ],
+      "source_question": "How many bars are shown in the chart?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0003",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Is the sum value of Madagascar more then Fiji?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0003.png",
+      "answers": [
+        "No"
+      ],
+      "source_question": "Is the sum value of Madagascar more then Fiji?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0004",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What's the value of the lowest bar?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0004.png",
+      "answers": [
+        "23"
+      ],
+      "source_question": "What's the value of the lowest bar?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0005",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the difference between the highest and the lowest green bar??",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0005.png",
+      "answers": [
+        "6"
+      ],
+      "source_question": "What is the difference between the highest and the lowest green bar??",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0006",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What percent who think of President Donald Trump as Dangerous?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0006.png",
+      "answers": [
+        "62"
+      ],
+      "source_question": "What percent who think of President Donald Trump as Dangerous?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0007",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Is the sum of the percents of Charismatic and Well-qualified to be president more than A strong leader ?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0007.png",
+      "answers": [
+        "Yes"
+      ],
+      "source_question": "Is the sum of the percents of Charismatic and Well-qualified to be president more than A strong leader ?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0008",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What was the 4th most popular emotion?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0008.png",
+      "answers": [
+        "Inspired"
+      ],
+      "source_question": "What was the 4th most popular emotion?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0009",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many more people felt inspired frequently than depressed frequently?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0009.png",
+      "answers": [
+        "0.03"
+      ],
+      "source_question": "How many more people felt inspired frequently than depressed frequently?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0010",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the value of Slovenia in the graph?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0010.png",
+      "answers": [
+        "1"
+      ],
+      "source_question": "What is the value of Slovenia in the graph?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0011",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the difference in value between Green bar and Orange bar?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0011.png",
+      "answers": [
+        "0.08"
+      ],
+      "source_question": "What is the difference in value between Green bar and Orange bar?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0012",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What's the lefmost value of bar in China?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0012.png",
+      "answers": [
+        "17"
+      ],
+      "source_question": "What's the lefmost value of bar in China?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0013",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What's the average of all the values in the green bars (round to one decimal)?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0013.png",
+      "answers": [
+        "21.6"
+      ],
+      "source_question": "What's the average of all the values in the green bars (round to one decimal)?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0014",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What's the percentage of U.S adults who refused?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0014.png",
+      "answers": [
+        "2"
+      ],
+      "source_question": "What's the percentage of U.S adults who refused?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0015",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Two segments have the same percentage value, what's that value?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0015.png",
+      "answers": [
+        "2"
+      ],
+      "source_question": "Two segments have the same percentage value, what's that value?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0016",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: When does the line reach the peak?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0016.png",
+      "answers": [
+        "2014"
+      ],
+      "source_question": "When does the line reach the peak?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0017",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: When does the line have the sharpest increase?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0017.png",
+      "answers": [
+        "2011"
+      ],
+      "source_question": "When does the line have the sharpest increase?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0018",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many colors are used in the graph?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0018.png",
+      "answers": [
+        "1"
+      ],
+      "source_question": "How many colors are used in the graph?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    },
+    {
+      "name": "chartqa_chartqa_0019",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Is the sum of largest two bars is greater then the sum of smallest 3 bars?",
+      "image_path": "/path/to/datasets/chartqa/images/chartqa_0019.png",
+      "answers": [
+        "No"
+      ],
+      "source_question": "Is the sum of largest two bars is greater then the sum of smallest 3 bars?",
+      "max_new_tokens": 32,
+      "dataset": "chartqa",
+      "type": "human_test"
+    }
+  ]
+}

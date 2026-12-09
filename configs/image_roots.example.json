@@ -1,0 +1,9 @@
+{
+  "textvqa": "/path/to/textvqa/train_images",
+  "ocrbench": "/path/to/vqa_eval/ocrbench/images",
+  "docvqa": "/path/to/vqa_eval/docvqa/images",
+  "chartqa": "/path/to/vqa_eval/chartqa/images",
+  "vqav2": "/path/to/derived_images/vqav2",
+  "gqa": "/path/to/derived_images/gqa",
+  "mmbench": "/path/to/derived_images/mmbench"
+}

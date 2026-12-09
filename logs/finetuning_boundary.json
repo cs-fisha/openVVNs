@@ -1,0 +1,83 @@
+{
+  "qwen35_08b": {
+    "full": {
+      "textvqa": 74.72,
+      "ocrbench": 78.6,
+      "docvqa": 83.76,
+      "chartqa": 56.8,
+      "mean": 73.47
+    },
+    "llm_only": {
+      "textvqa": 75.56,
+      "ocrbench": 77.6,
+      "docvqa": 83.2,
+      "chartqa": 59.0,
+      "mean": 73.84
+    },
+    "llm_random": {
+      "textvqa": 74.86,
+      "ocrbench": 78.6,
+      "docvqa": 83.7,
+      "chartqa": 57.4,
+      "mean": 73.64
+    },
+    "llm_vvn": {
+      "textvqa": 74.64,
+      "ocrbench": 77.4,
+      "docvqa": 82.44,
+      "chartqa": 58.4,
+      "mean": 73.22
+    },
+    "vit_only": {
+      "textvqa": 68.9,
+      "ocrbench": 79.2,
+      "docvqa": 84.78,
+      "chartqa": 55.8,
+      "mean": 72.17
+    }
+  },
+  "qwen35_2b": {
+    "full": {
+      "textvqa": 82.14,
+      "ocrbench": 83.8,
+      "docvqa": 88.86,
+      "chartqa": 65.0,
+      "mean": 79.95
+    },
+    "llm_only": {
+      "textvqa": 82.52,
+      "ocrbench": 83.8,
+      "docvqa": 89.46,
+      "chartqa": 67.0,
+      "mean": 80.69
+    },
+    "llm_random": {
+      "textvqa": 83.1,
+      "ocrbench": 83.0,
+      "docvqa": 89.31,
+      "chartqa": 66.6,
+      "mean": 80.5
+    },
+    "llm_vvn": {
+      "textvqa": 83.04,
+      "ocrbench": 83.0,
+      "docvqa": 87.85,
+      "chartqa": 67.4,
+      "mean": 80.32
+    },
+    "vit_only": {
+      "textvqa": 77.44,
+      "ocrbench": 81.8,
+      "docvqa": 86.81,
+      "chartqa": 64.4,
+      "mean": 77.61
+    },
+    "vvn_only": {
+      "textvqa": 77.8,
+      "ocrbench": 83.8,
+      "docvqa": 88.39,
+      "chartqa": 64.8,
+      "mean": 78.7
+    }
+  }
+}

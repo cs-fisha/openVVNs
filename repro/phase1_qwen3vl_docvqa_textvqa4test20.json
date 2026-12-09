@@ -1,0 +1,326 @@
+{
+  "model_name": "Qwen3-VL-8B-Instruct-docvqa-TextVQA4Transfer20",
+  "model_path": "/path/to/models/Qwen3-VL-8B-Instruct",
+  "max_new_tokens": 32,
+  "temperature": 0,
+  "dataset": "docvqa",
+  "num_probes": 20,
+  "test_limit": 20,
+  "excluded_detect_image_paths": [],
+  "probes": [
+    {
+      "name": "docvqa_docvqa_0000",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the ‘actual’ value per 1000, during the year 1975?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0000.png",
+      "answers": [
+        "0.28"
+      ],
+      "source_question": "What is the ‘actual’ value per 1000, during the year 1975?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "49153",
+      "question_types": [
+        "figure/diagram"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0001",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is name of university?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0001.png",
+      "answers": [
+        "university of california",
+        "University of California",
+        "university of california, san diego"
+      ],
+      "source_question": "What is name of university?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "24580",
+      "question_types": [
+        "others"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0002",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the name of the company?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0002.png",
+      "answers": [
+        "itc limited",
+        "ITC Limited"
+      ],
+      "source_question": "What is the name of the company?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57349",
+      "question_types": [
+        "layout"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0003",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Where is the university located ?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0003.png",
+      "answers": [
+        "san diego",
+        "San Diego"
+      ],
+      "source_question": "Where is the university located ?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "24581",
+      "question_types": [
+        "others"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0004",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: To whom is the document sent?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0004.png",
+      "answers": [
+        "Paul"
+      ],
+      "source_question": "To whom is the document sent?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "24582",
+      "question_types": [
+        "handwritten",
+        "form"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0005",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What the location address of NSDA?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0005.png",
+      "answers": [
+        "1128 SIXTEENTH ST., N. W., WASHINGTON, D. C. 20036",
+        "1128 sixteenth st., N. W., washington, D. C. 20036"
+      ],
+      "source_question": "What the location address of NSDA?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "39079",
+      "question_types": [
+        "layout"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0006",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is ITC's brand of Atta featured in the advertisement?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0006.png",
+      "answers": [
+        "aashirvaad",
+        "Aashirvaad"
+      ],
+      "source_question": "What is ITC's brand of Atta featured in the advertisement?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57357",
+      "question_types": [
+        "Image/Photo"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0007",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the name of foundation?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0007.png",
+      "answers": [
+        "The Robert A. Welch Foundation"
+      ],
+      "source_question": "What is the name of foundation?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "24426",
+      "question_types": [
+        "layout"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0008",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What time is the ‘coffee break’?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0008.png",
+      "answers": [
+        "11:14 to 11:39 a.m.",
+        "11.14 to 11.39 a.m."
+      ],
+      "source_question": "What time is the ‘coffee break’?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "49168",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0009",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: According to budget request summary what is total amount of other expenses??",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0009.png",
+      "answers": [
+        "$975.00",
+        "975.00"
+      ],
+      "source_question": "According to budget request summary what is total amount of other expenses??",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "24423",
+      "question_types": [
+        "form",
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0010",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: Who is ‘presiding’ TRRF GENERAL SESSION (PART 1)?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0010.png",
+      "answers": [
+        "TRRF Vice President",
+        "lee a. waller"
+      ],
+      "source_question": "Who is ‘presiding’ TRRF GENERAL SESSION (PART 1)?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "49172",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0011",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the name of the choco fills advertised?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0011.png",
+      "answers": [
+        "dark fantasy",
+        "Dark fantasy"
+      ],
+      "source_question": "What is the name of the choco fills advertised?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57364",
+      "question_types": [
+        "Image/Photo"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0012",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the name of the fashion wear/clothing advertise",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0012.png",
+      "answers": [
+        "wills lifestyle",
+        "Wills Lifestyle"
+      ],
+      "source_question": "What is the name of the fashion wear/clothing advertise",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57366",
+      "question_types": [
+        "Image/Photo"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0013",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many nomination committee meetings has Y. C. Deveshwar attended?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0013.png",
+      "answers": [
+        "2"
+      ],
+      "source_question": "How many nomination committee meetings has Y. C. Deveshwar attended?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57368",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0014",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What time is ‘question and answers ‘session?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0014.png",
+      "answers": [
+        "12:25 to 12:58 p.m."
+      ],
+      "source_question": "What time is ‘question and answers ‘session?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "49177",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0015",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many nomination committee meetings has S. Banerjee attended?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0015.png",
+      "answers": [
+        "2"
+      ],
+      "source_question": "How many nomination committee meetings has S. Banerjee attended?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57370",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0016",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the 'no. of persons present' for the sustainability committee meeting held on 5th April, 2012?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0016.png",
+      "answers": [
+        "6"
+      ],
+      "source_question": "What is the 'no. of persons present' for the sustainability committee meeting held on 5th April, 2012?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57371",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0017",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What is the committee strength for the sustainability committee meeting held on 5th April, 2012?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0017.png",
+      "answers": [
+        "6"
+      ],
+      "source_question": "What is the committee strength for the sustainability committee meeting held on 5th April, 2012?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57372",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0018",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: What session is at 2.00 to 5.00p.m.?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0018.png",
+      "answers": [
+        "trrf scientific advisory council meeting",
+        "TRRF Scientific Advisory Council Meeting"
+      ],
+      "source_question": "What session is at 2.00 to 5.00p.m.?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "49181",
+      "question_types": [
+        "table/list"
+      ]
+    },
+    {
+      "name": "docvqa_docvqa_0019",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: How many sustainability committee meetings has Y. C. Deveshwar attended?",
+      "image_path": "/path/to/datasets/docvqa/images/docvqa_0019.png",
+      "answers": [
+        "3"
+      ],
+      "source_question": "How many sustainability committee meetings has Y. C. Deveshwar attended?",
+      "max_new_tokens": 32,
+      "dataset": "docvqa",
+      "questionId": "57373",
+      "question_types": [
+        "table/list"
+      ]
+    }
+  ]
+}

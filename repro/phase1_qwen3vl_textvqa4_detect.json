@@ -1,0 +1,99 @@
+{
+  "model_name": "Qwen3-VL-8B-Instruct-TextVQA4-Detect",
+  "model_path": "/path/to/models/Qwen3-VL-8B-Instruct",
+  "max_new_tokens": 32,
+  "temperature": 0,
+  "dataset": "textvqa4_detect",
+  "num_probes": 4,
+  "selection_rule": "first 4 unique TextVQA images from phase1_qwen25vl_textvqa_eval500_excl_uniqueA5",
+  "probes": [
+    {
+      "name": "textvqa4detect_textvqa_0000",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is the time?",
+      "image_path": "/path/to/datasets/textvqa/train_images/181f00d3ee2b2076.jpg",
+      "answers": [
+        "5:41",
+        "5:41",
+        "8:00",
+        "5:41",
+        "5:40",
+        "5:41",
+        "5:42",
+        "5:41",
+        "8:00",
+        "5:41"
+      ],
+      "question_id": 34608,
+      "max_new_tokens": 32,
+      "source_image_id": "181f00d3ee2b2076",
+      "source_question": "what is the time?",
+      "dataset": "textvqa"
+    },
+    {
+      "name": "textvqa4detect_textvqa_0002",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: who is at the center of all of this?",
+      "image_path": "/path/to/datasets/textvqa/train_images/30f9b48158fc56e6.jpg",
+      "answers": [
+        "bryan owens",
+        "alexa curtis",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "bryan owens",
+        "mahou",
+        "agile experience design makeup"
+      ],
+      "question_id": 34610,
+      "max_new_tokens": 32,
+      "source_image_id": "30f9b48158fc56e6",
+      "source_question": "who is at the center of all of this?",
+      "dataset": "textvqa"
+    },
+    {
+      "name": "textvqa4detect_textvqa_0003",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: who was the photographer?",
+      "image_path": "/path/to/datasets/textvqa/train_images/4ffbb21f379cccbe.jpg",
+      "answers": [
+        "philippe molitor",
+        "philippe molitor",
+        "philippe molitor",
+        "philippe molitor",
+        "clardajne",
+        "phillipe molida",
+        "l",
+        "no",
+        "phillipe meltow",
+        "philippe molitar"
+      ],
+      "question_id": 34611,
+      "max_new_tokens": 32,
+      "source_image_id": "4ffbb21f379cccbe",
+      "source_question": "who was the photographer?",
+      "dataset": "textvqa"
+    },
+    {
+      "name": "textvqa4detect_textvqa_0004",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: are these switches on or off?",
+      "image_path": "/path/to/datasets/textvqa/train_images/4dc59c7e57fa8968.jpg",
+      "answers": [
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off"
+      ],
+      "question_id": 34612,
+      "max_new_tokens": 32,
+      "source_image_id": "4dc59c7e57fa8968",
+      "source_question": "are these switches on or off?",
+      "dataset": "textvqa"
+    }
+  ]
+}

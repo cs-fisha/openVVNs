@@ -1,0 +1,252 @@
+{
+  "model_name": "Qwen3-VL-8B-Instruct-ocrbench-TextVQA4Transfer20",
+  "model_path": "/path/to/models/Qwen3-VL-8B-Instruct",
+  "max_new_tokens": 32,
+  "temperature": 0,
+  "dataset": "ocrbench",
+  "num_probes": 20,
+  "test_limit": 20,
+  "excluded_detect_image_paths": [],
+  "probes": [
+    {
+      "name": "ocrbench_ocrbench_0000",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0000.png",
+      "answers": [
+        "CENTRE"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0001",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0001.png",
+      "answers": [
+        "FRIEND"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0002",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0002.png",
+      "answers": [
+        "CHAIN"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0003",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0003.png",
+      "answers": [
+        "CLOSE"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0004",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0004.png",
+      "answers": [
+        "MARKET"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0005",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0005.png",
+      "answers": [
+        "EXTRA"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0006",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0006.png",
+      "answers": [
+        "MOBI"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0007",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0007.png",
+      "answers": [
+        "COTTAGE"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0008",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0008.png",
+      "answers": [
+        "AHEAD"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0009",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0009.png",
+      "answers": [
+        "TIMES"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0010",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0010.png",
+      "answers": [
+        "AIRES"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0011",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0011.png",
+      "answers": [
+        "KARI"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0012",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0012.png",
+      "answers": [
+        "VOTE"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0013",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0013.png",
+      "answers": [
+        "WONDERS"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0014",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0014.png",
+      "answers": [
+        "GROUP"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0015",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0015.png",
+      "answers": [
+        "under"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0016",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0016.png",
+      "answers": [
+        "palace"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0017",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0017.png",
+      "answers": [
+        "high"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0018",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0018.png",
+      "answers": [
+        "grocery"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    },
+    {
+      "name": "ocrbench_ocrbench_0019",
+      "prompt": "Answer the question based on the image. Keep the answer short.\nQuestion: what is written in the image?",
+      "image_path": "/path/to/datasets/ocrbench/images/ocrbench_0019.png",
+      "answers": [
+        "gallery"
+      ],
+      "source_question": "what is written in the image?",
+      "max_new_tokens": 32,
+      "dataset": "ocrbench",
+      "question_type": "Regular Text Recognition"
+    }
+  ]
+}

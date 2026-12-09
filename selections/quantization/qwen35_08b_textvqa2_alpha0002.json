@@ -1,0 +1,1745 @@
+{
+  "model_path": "/path/to/models/Qwen3.5-0.8B",
+  "config": "qwen3.5 vision max_abs_activation two_probe_intersection",
+  "score_mode": "max_abs_activation_over_visual_tokens",
+  "alpha": 0.002,
+  "num_probes": 2,
+  "probes": [
+    {
+      "image_id": "181f00d3ee2b2076",
+      "image_path": "/path/to/datasets/textvqa/train_images/181f00d3ee2b2076.jpg",
+      "question_id": 34608,
+      "question": "what is the time?"
+    },
+    {
+      "image_id": "30f9b48158fc56e6",
+      "image_path": "/path/to/datasets/textvqa/train_images/30f9b48158fc56e6.jpg",
+      "question_id": 34610,
+      "question": "who is at the center of all of this?"
+    }
+  ],
+  "selected": {
+    "qwen35_attn_q": {
+      "0": [],
+      "1": [
+        224
+      ],
+      "2": [
+        478
+      ],
+      "3": [],
+      "4": [
+        767
+      ],
+      "5": [
+        704
+      ],
+      "6": [
+        80
+      ],
+      "7": [],
+      "8": [
+        124
+      ],
+      "9": [
+        123
+      ],
+      "10": [
+        90
+      ],
+      "11": [
+        716
+      ]
+    },
+    "qwen35_attn_k": {
+      "0": [
+        630
+      ],
+      "1": [
+        224
+      ],
+      "2": [],
+      "3": [
+        544
+      ],
+      "4": [],
+      "5": [],
+      "6": [
+        624
+      ],
+      "7": [
+        336
+      ],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": []
+    },
+    "qwen35_attn_v": {
+      "0": [],
+      "1": [],
+      "2": [
+        509
+      ],
+      "3": [
+        537
+      ],
+      "4": [
+        255
+      ],
+      "5": [
+        310
+      ],
+      "6": [],
+      "7": [],
+      "8": [],
+      "9": [],
+      "10": [],
+      "11": []
+    },
+    "qwen35_attn_out": {
+      "0": [
+        344
+      ],
+      "1": [
+        633
+      ],
+      "2": [
+        145
+      ],
+      "3": [
+        720
+      ],
+      "4": [
+        720
+      ],
+      "5": [
+        720
+      ],
+      "6": [
+        720
+      ],
+      "7": [
+        720
+      ],
+      "8": [
+        145
+      ],
+      "9": [
+        145
+      ],
+      "10": [
+        360
+      ],
+      "11": [
+        145
+      ]
+    },
+    "qwen35_mlp_fc1": {
+      "0": [
+        93,
+        654,
+        2364,
+        2624,
+        2996
+      ],
+      "1": [
+        2597,
+        3009
+      ],
+      "2": [
+        424,
+        977,
+        1458,
+        2081
+      ],
+      "3": [
+        191,
+        1001,
+        1049,
+        1269
+      ],
+      "4": [
+        105,
+        411,
+        1883,
+        2229
+      ],
+      "5": [
+        153,
+        401,
+        1449,
+        1771,
+        2659,
+        2996
+      ],
+      "6": [
+        311,
+        871,
+        1181,
+        1624,
+        1693,
+        3019
+      ],
+      "7": [
+        28,
+        1427,
+        2808
+      ],
+      "8": [
+        1037,
+        2576,
+        2998
+      ],
+      "9": [
+        143,
+        1038,
+        1485,
+        2059,
+        2092
+      ],
+      "10": [
+        333,
+        408,
+        1592
+      ],
+      "11": [
+        163,
+        964,
+        1908,
+        2307,
+        2511,
+        2644
+      ]
+    },
+    "qwen35_mlp_fc2": {
+      "0": [
+        145
+      ],
+      "1": [
+        145
+      ],
+      "2": [
+        720
+      ],
+      "3": [
+        145
+      ],
+      "4": [
+        67
+      ],
+      "5": [
+        67
+      ],
+      "6": [
+        67
+      ],
+      "7": [
+        720
+      ],
+      "8": [
+        145
+      ],
+      "9": [
+        483
+      ],
+      "10": [
+        483
+      ],
+      "11": [
+        145
+      ]
+    }
+  },
+  "selected_counts": {
+    "qwen35_attn_q": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 0,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1
+    },
+    "qwen35_attn_k": {
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 1,
+      "7": 1,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "qwen35_attn_v": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0
+    },
+    "qwen35_attn_out": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1
+    },
+    "qwen35_mlp_fc1": {
+      "0": 5,
+      "1": 2,
+      "2": 4,
+      "3": 4,
+      "4": 4,
+      "5": 6,
+      "6": 6,
+      "7": 3,
+      "8": 3,
+      "9": 5,
+      "10": 3,
+      "11": 6
+    },
+    "qwen35_mlp_fc2": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1,
+      "11": 1
+    }
+  },
+  "dimensions": {
+    "qwen35_attn_q": {
+      "0": 768,
+      "1": 768,
+      "2": 768,
+      "3": 768,
+      "4": 768,
+      "5": 768,
+      "6": 768,
+      "7": 768,
+      "8": 768,
+      "9": 768,
+      "10": 768,
+      "11": 768
+    },
+    "qwen35_attn_k": {
+      "0": 768,
+      "1": 768,
+      "2": 768,
+      "3": 768,
+      "4": 768,
+      "5": 768,
+      "6": 768,
+      "7": 768,
+      "8": 768,
+      "9": 768,
+      "10": 768,
+      "11": 768
+    },
+    "qwen35_attn_v": {
+      "0": 768,
+      "1": 768,
+      "2": 768,
+      "3": 768,
+      "4": 768,
+      "5": 768,
+      "6": 768,
+      "7": 768,
+      "8": 768,
+      "9": 768,
+      "10": 768,
+      "11": 768
+    },
+    "qwen35_attn_out": {
+      "0": 768,
+      "1": 768,
+      "2": 768,
+      "3": 768,
+      "4": 768,
+      "5": 768,
+      "6": 768,
+      "7": 768,
+      "8": 768,
+      "9": 768,
+      "10": 768,
+      "11": 768
+    },
+    "qwen35_mlp_fc1": {
+      "0": 3072,
+      "1": 3072,
+      "2": 3072,
+      "3": 3072,
+      "4": 3072,
+      "5": 3072,
+      "6": 3072,
+      "7": 3072,
+      "8": 3072,
+      "9": 3072,
+      "10": 3072,
+      "11": 3072
+    },
+    "qwen35_mlp_fc2": {
+      "0": 768,
+      "1": 768,
+      "2": 768,
+      "3": 768,
+      "4": 768,
+      "5": 768,
+      "6": 768,
+      "7": 768,
+      "8": 768,
+      "9": 768,
+      "10": 768,
+      "11": 768
+    }
+  },
+  "total_selected": 93,
+  "per_probe_summary": [
+    {
+      "probe": {
+        "image_id": "181f00d3ee2b2076",
+        "image_path": "/path/to/datasets/textvqa/train_images/181f00d3ee2b2076.jpg",
+        "question_id": 34608,
+        "question": "what is the time?"
+      },
+      "sites": {
+        "qwen35_attn_q": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.375,
+            "top_indices": [
+              317
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 13.1875,
+            "top_indices": [
+              224
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.375,
+            "top_indices": [
+              478
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.0625,
+            "top_indices": [
+              576
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.5625,
+            "top_indices": [
+              767
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 15.75,
+            "top_indices": [
+              704
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 14.5,
+            "top_indices": [
+              80
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 13.875,
+            "top_indices": [
+              206
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 14.5,
+            "top_indices": [
+              124
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.0625,
+            "top_indices": [
+              123
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.8125,
+            "top_indices": [
+              90
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.9375,
+            "top_indices": [
+              716
+            ]
+          }
+        },
+        "qwen35_attn_k": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.59375,
+            "top_indices": [
+              630
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.6875,
+            "top_indices": [
+              224
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.1875,
+            "top_indices": [
+              128
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.4375,
+            "top_indices": [
+              544
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.75,
+            "top_indices": [
+              336
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.5,
+            "top_indices": [
+              224
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.25,
+            "top_indices": [
+              624
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.375,
+            "top_indices": [
+              336
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.875,
+            "top_indices": [
+              432
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.5625,
+            "top_indices": [
+              560
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.5625,
+            "top_indices": [
+              478
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 9.9375,
+            "top_indices": [
+              492
+            ]
+          }
+        },
+        "qwen35_attn_v": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.234375,
+            "top_indices": [
+              264
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.484375,
+            "top_indices": [
+              36
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.90625,
+            "top_indices": [
+              509
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 5.0,
+            "top_indices": [
+              537
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.78125,
+            "top_indices": [
+              255
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 5.1875,
+            "top_indices": [
+              310
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.21875,
+            "top_indices": [
+              646
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.890625,
+            "top_indices": [
+              694
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.765625,
+            "top_indices": [
+              477
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.96875,
+            "top_indices": [
+              268
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 6.5,
+            "top_indices": [
+              724
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.1875,
+            "top_indices": [
+              766
+            ]
+          }
+        },
+        "qwen35_attn_out": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.4375,
+            "top_indices": [
+              344
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.984375,
+            "top_indices": [
+              633
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.5625,
+            "top_indices": [
+              145
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.3984375,
+            "top_indices": [
+              720
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.375,
+            "top_indices": [
+              720
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.53125,
+            "top_indices": [
+              720
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.8828125,
+            "top_indices": [
+              720
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 0.9453125,
+            "top_indices": [
+              720
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.84375,
+            "top_indices": [
+              145
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.9765625,
+            "top_indices": [
+              145
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.046875,
+            "top_indices": [
+              360
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.625,
+            "top_indices": [
+              145
+            ]
+          }
+        },
+        "qwen35_mlp_fc1": {
+          "0": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 20.875,
+            "top_indices": [
+              93,
+              573,
+              654,
+              2364,
+              2624,
+              2996
+            ]
+          },
+          "1": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.125,
+            "top_indices": [
+              222,
+              588,
+              1792,
+              2522,
+              2597,
+              3009
+            ]
+          },
+          "2": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 7.15625,
+            "top_indices": [
+              424,
+              977,
+              1405,
+              1458,
+              1747,
+              2081
+            ]
+          },
+          "3": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 9.375,
+            "top_indices": [
+              8,
+              71,
+              191,
+              1001,
+              1049,
+              1269
+            ]
+          },
+          "4": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.0625,
+            "top_indices": [
+              105,
+              411,
+              1053,
+              1883,
+              1905,
+              2229
+            ]
+          },
+          "5": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 97.5,
+            "top_indices": [
+              153,
+              401,
+              1449,
+              1771,
+              2659,
+              2996
+            ]
+          },
+          "6": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 9.375,
+            "top_indices": [
+              311,
+              871,
+              1181,
+              1624,
+              1693,
+              3019
+            ]
+          },
+          "7": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.3125,
+            "top_indices": [
+              28,
+              1390,
+              1427,
+              2204,
+              2661,
+              2808
+            ]
+          },
+          "8": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 27.125,
+            "top_indices": [
+              955,
+              1037,
+              1766,
+              2576,
+              2683,
+              2998
+            ]
+          },
+          "9": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 346.0,
+            "top_indices": [
+              143,
+              1038,
+              1485,
+              2059,
+              2092,
+              2128
+            ]
+          },
+          "10": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 160.0,
+            "top_indices": [
+              61,
+              333,
+              408,
+              586,
+              869,
+              1592
+            ]
+          },
+          "11": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 498.0,
+            "top_indices": [
+              163,
+              964,
+              1908,
+              2307,
+              2511,
+              2644
+            ]
+          }
+        },
+        "qwen35_mlp_fc2": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.703125,
+            "top_indices": [
+              145
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 6.875,
+            "top_indices": [
+              145
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.03125,
+            "top_indices": [
+              720
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.640625,
+            "top_indices": [
+              145
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.0625,
+            "top_indices": [
+              67
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 82.0,
+            "top_indices": [
+              67
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 5.0625,
+            "top_indices": [
+              67
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.03125,
+            "top_indices": [
+              720
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.953125,
+            "top_indices": [
+              145
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 67.5,
+            "top_indices": [
+              483
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.875,
+            "top_indices": [
+              483
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2496.0,
+            "top_indices": [
+              145
+            ]
+          }
+        }
+      }
+    },
+    {
+      "probe": {
+        "image_id": "30f9b48158fc56e6",
+        "image_path": "/path/to/datasets/textvqa/train_images/30f9b48158fc56e6.jpg",
+        "question_id": 34610,
+        "question": "who is at the center of all of this?"
+      },
+      "sites": {
+        "qwen35_attn_q": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.34375,
+            "top_indices": [
+              318
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.3125,
+            "top_indices": [
+              224
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 13.5,
+            "top_indices": [
+              478
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.6875,
+            "top_indices": [
+              544
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.9375,
+            "top_indices": [
+              767
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 17.375,
+            "top_indices": [
+              704
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 15.625,
+            "top_indices": [
+              80
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 14.1875,
+            "top_indices": [
+              607
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 15.1875,
+            "top_indices": [
+              124
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.5625,
+            "top_indices": [
+              123
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.3125,
+            "top_indices": [
+              90
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.5,
+            "top_indices": [
+              716
+            ]
+          }
+        },
+        "qwen35_attn_k": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.53125,
+            "top_indices": [
+              630
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 9.0,
+            "top_indices": [
+              224
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.4375,
+            "top_indices": [
+              256
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.1875,
+            "top_indices": [
+              544
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.4375,
+            "top_indices": [
+              705
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.0,
+            "top_indices": [
+              704
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.875,
+            "top_indices": [
+              624
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 11.75,
+            "top_indices": [
+              336
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 10.75,
+            "top_indices": [
+              80
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 9.0625,
+            "top_indices": [
+              480
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.6875,
+            "top_indices": [
+              111
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 9.8125,
+            "top_indices": [
+              513
+            ]
+          }
+        },
+        "qwen35_attn_v": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.109375,
+            "top_indices": [
+              148
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.59375,
+            "top_indices": [
+              546
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.96875,
+            "top_indices": [
+              509
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.46875,
+            "top_indices": [
+              537
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.8125,
+            "top_indices": [
+              255
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.6875,
+            "top_indices": [
+              310
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.28125,
+            "top_indices": [
+              240
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.53125,
+            "top_indices": [
+              259
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.71875,
+            "top_indices": [
+              465
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 6.15625,
+            "top_indices": [
+              181
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.15625,
+            "top_indices": [
+              315
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 8.1875,
+            "top_indices": [
+              745
+            ]
+          }
+        },
+        "qwen35_attn_out": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.578125,
+            "top_indices": [
+              344
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.015625,
+            "top_indices": [
+              633
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.65625,
+            "top_indices": [
+              145
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.46875,
+            "top_indices": [
+              720
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.453125,
+            "top_indices": [
+              720
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.53125,
+            "top_indices": [
+              720
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.34375,
+            "top_indices": [
+              720
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.0234375,
+            "top_indices": [
+              720
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.8828125,
+            "top_indices": [
+              145
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.140625,
+            "top_indices": [
+              145
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.9453125,
+            "top_indices": [
+              360
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 12.0,
+            "top_indices": [
+              145
+            ]
+          }
+        },
+        "qwen35_mlp_fc1": {
+          "0": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 21.25,
+            "top_indices": [
+              93,
+              654,
+              1767,
+              2364,
+              2624,
+              2996
+            ]
+          },
+          "1": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.5625,
+            "top_indices": [
+              178,
+              577,
+              1651,
+              2423,
+              2597,
+              3009
+            ]
+          },
+          "2": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 7.21875,
+            "top_indices": [
+              424,
+              515,
+              977,
+              1458,
+              1912,
+              2081
+            ]
+          },
+          "3": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 8.1875,
+            "top_indices": [
+              191,
+              373,
+              1001,
+              1049,
+              1269,
+              2218
+            ]
+          },
+          "4": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.0625,
+            "top_indices": [
+              105,
+              282,
+              411,
+              1185,
+              1883,
+              2229
+            ]
+          },
+          "5": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 98.5,
+            "top_indices": [
+              153,
+              401,
+              1449,
+              1771,
+              2659,
+              2996
+            ]
+          },
+          "6": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 9.4375,
+            "top_indices": [
+              311,
+              871,
+              1181,
+              1624,
+              1693,
+              3019
+            ]
+          },
+          "7": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 10.75,
+            "top_indices": [
+              28,
+              419,
+              856,
+              1245,
+              1427,
+              2808
+            ]
+          },
+          "8": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 27.75,
+            "top_indices": [
+              1037,
+              2576,
+              2813,
+              2867,
+              2983,
+              2998
+            ]
+          },
+          "9": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 320.0,
+            "top_indices": [
+              143,
+              1038,
+              1485,
+              2059,
+              2092,
+              2400
+            ]
+          },
+          "10": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 158.0,
+            "top_indices": [
+              78,
+              333,
+              408,
+              1149,
+              1592,
+              1595
+            ]
+          },
+          "11": {
+            "dimension": 3072,
+            "k": 6,
+            "max_abs_activation": 516.0,
+            "top_indices": [
+              163,
+              964,
+              1908,
+              2307,
+              2511,
+              2644
+            ]
+          }
+        },
+        "qwen35_mlp_fc2": {
+          "0": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 4.1875,
+            "top_indices": [
+              145
+            ]
+          },
+          "1": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 6.90625,
+            "top_indices": [
+              145
+            ]
+          },
+          "2": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.96875,
+            "top_indices": [
+              720
+            ]
+          },
+          "3": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 1.703125,
+            "top_indices": [
+              145
+            ]
+          },
+          "4": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.953125,
+            "top_indices": [
+              67
+            ]
+          },
+          "5": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 87.0,
+            "top_indices": [
+              67
+            ]
+          },
+          "6": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 5.09375,
+            "top_indices": [
+              67
+            ]
+          },
+          "7": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2.015625,
+            "top_indices": [
+              720
+            ]
+          },
+          "8": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 3.046875,
+            "top_indices": [
+              145
+            ]
+          },
+          "9": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 62.5,
+            "top_indices": [
+              483
+            ]
+          },
+          "10": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 7.9375,
+            "top_indices": [
+              483
+            ]
+          },
+          "11": {
+            "dimension": 768,
+            "k": 1,
+            "max_abs_activation": 2608.0,
+            "top_indices": [
+              145
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

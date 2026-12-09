@@ -1,0 +1,18 @@
+# Core runtime (install PyTorch for your CUDA or Ascend NPU platform first)
+transformers>=4.51.0
+accelerate>=1.0.0
+safetensors>=0.4.5
+pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+matplotlib>=3.8.0
+einops>=0.8.0
+timm>=1.0.0
+tqdm>=4.66.0
+pyarrow>=15.0.0
+huggingface-hub>=0.25.0
+datasets>=2.20.0
+# Optional: for CUDA packed UINT4/G128 kernels (CPU/NPU portable reference is included)
+# torchao>=0.10.0
