@@ -10,13 +10,12 @@
   <strong>Ziyuan Fang</strong><sup>1</sup>,
   <strong>Feng Tang</strong><sup>1</sup>,
   <strong>Xin Liu</strong><sup>1</sup>,
-  <strong>Tianzhu Zhang</strong><sup>1,3,*</sup>
+  <strong>Tianzhu Zhang</strong><sup>1,*</sup>
 </p>
 
 <p>
-  <sup>1</sup>University of Science and Technology of China &nbsp;&middot;&nbsp;
+  <sup>1</sup>National Key Laboratory of Deep Space Exploration / School of Information Science and Technology, University of Science and Technology of China<br>
   <sup>2</sup>School of Computer and Information, Hefei University of Technology<br>
-  <sup>3</sup>National Key Laboratory of Deep Space Exploration / School of Information Science and Technology<br>
   <sub><sup>*</sup>Corresponding authors: <code>jzhaoch@hfut.edu.cn</code>, <code>tzzhang@ustc.edu.cn</code> &nbsp;|&nbsp; First author: <code>cs_fisha@mail.ustc.edu.cn</code></sub>
 </p>
 
